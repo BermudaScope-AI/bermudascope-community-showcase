@@ -2,9 +2,18 @@
 
 [简体中文](README.zh-CN.md)
 
-Explore research findings from the BermudaScope team and community. Each entry describes what was found, how BermudaScope helped, and where to find the original work and its supporting evidence.
+Explore research findings from the BermudaScope team and community. Each entry describes a finding made with BermudaScope and links to the original project, paper, or other public materials.
 
-Have a finding to share? Submit a link to a public repository, paper, or report. [Submit a finding](https://github.com/BermudaScope-AI/bermudascope-community-showcase/issues/new?template=share-a-finding.yml) · [Submission and review guide](CONTRIBUTING.md)
+## How to submit a finding
+
+1. **Prepare your materials.** Include author credit, a summary of the finding, how you used BermudaScope, and a link to a public repository, paper, or report. Add a version link, reproduction instructions, or an independent verification record if available.
+2. **Submit the form.** You can write in English or Chinese. The research area is optional. Confirm that you have permission to share the materials, check the permission box, then select **Create**. Submission issues and comments are public as soon as they are posted. [Open the submission form](https://github.com/BermudaScope-AI/Bermudascope-Showcase/issues/new?template=share-a-finding.yml)
+3. **Follow the review in the issue.** Maintainers check the author credit, material links, and description. They will ask for clarification in the issue if more information is needed.
+4. **See the finding in the showcase.** If accepted, a maintainer adds the finding to both language versions through a pull request, posts the listing link in the submission issue, and closes it.
+
+[Read the submission and review guide](CONTRIBUTING.md)
+
+The showcase credits the authors of accepted findings. The original repository, paper, or report stays with its publisher. **Authors are responsible for the scientific claims and evidence in their community findings. BermudaScope reviews submissions to decide which findings to include in the showcase.**
 
 ## Research findings
 
@@ -17,6 +26,4 @@ Have a finding to share? Submit a link to a public repository, paper, or report.
 
 ### Community findings
 
-Accepted entries credit the authors and link to the original work, which stays with its publisher. The submission issue records the review and links back to the listing.
-
-Authors are responsible for the scientific claims and evidence in their community findings. BermudaScope reviews submissions for inclusion in the showcase.
+Community submissions are open.
