@@ -1,0 +1,71 @@
+name: Share a research finding / 分享科研成果
+description: Submit a public repository, paper, or report. 投稿可附公开仓库、论文或报告。
+title: "[Submission] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can submit in English or Chinese. The maintainers review the submission before adding it to the showcase. Issues and review comments are public as soon as they are posted. Include only materials you have permission to share publicly.
+
+        支持中英文投稿。审核通过后，维护者会将成果加入展厅。投稿 Issue 和审核评论发布后即公开，请只填写你有权公开分享的材料。
+
+  - type: input
+    id: authors
+    attributes:
+      label: Authors and credit / 作者与署名
+      description: Provide the names or handles to credit in the listing. 请填写展厅应展示的作者或团队名称。
+    validations:
+      required: true
+
+  - type: dropdown
+    id: research_area
+    attributes:
+      label: Research area / 研究领域
+      description: Select the closest area if you know it. 如已明确所属领域，请选择最接近的一项。
+      options:
+        - Unspecified / 未分类
+        - Optimization / 优化
+        - Mathematics / 数学
+        - Computer science / 计算机科学
+        - Physics / 物理学
+        - Chemistry and materials / 化学与材料
+        - Life sciences and medicine / 生命科学与医学
+        - Engineering / 工程
+        - Economics and social sciences / 经济与社会科学
+        - Other / 其他
+      default: 0
+    validations:
+      required: false
+
+  - type: textarea
+    id: finding
+    attributes:
+      label: What did you find? / 你发现了什么？
+      description: Summarize the result and its scope in two or three sentences. 用两三句话说明发现及其适用范围，Issue 标题可作为展厅条目标题。
+    validations:
+      required: true
+
+  - type: textarea
+    id: bermudascope_contribution
+    attributes:
+      label: How did you use BermudaScope? / 百慕大参与了什么？
+      description: Describe the research steps it helped with. 请说明百慕大参与的具体环节，例如寻找反例、测试方法或核验计算。
+    validations:
+      required: true
+
+  - type: textarea
+    id: public_materials
+    attributes:
+      label: Public materials and evidence / 公开材料与证据
+      description: Link to the original repository, paper, or report. 请附原始仓库、论文或报告链接。如有版本链接、复现办法或独立核验记录，也可一并附上。
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Permission to list the finding / 收录授权
+      options:
+        - label: I have permission to share these materials publicly and agree to have the summary, author credit, and links included in the public showcase if accepted. 我有权公开分享这些材料，并同意审核通过后在展厅展示成果摘要、署名和链接。
+          required: true
